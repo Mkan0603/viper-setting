@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACV Viper - Dealer Settings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="user-profile">
+                    <div class="avatar">MK</div>
+                    <div class="user-info">
+                        <p class="user-name">Margaux Kan</p>
+                        <p class="user-title">ACV Uat</p>
+                    </div>
+                    <button class="dropdown-btn">▼</button>
+                </div>
+            </div>
+
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item">
+                    <span class="menu-icon">☰</span>
+                    <span>Developer Menu</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="menu-icon">◻</span>
+                    <span>Inspections</span>
+                </a>
+                <a href="#" class="menu-item active">
+                    <span class="menu-icon">⚙</span>
+                    <span>Dealer Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="logout-btn">
+                    <span class="logout-icon">↗</span>
+                    <span>Logout</span>
+                </a>
+                <div class="logo">ACV VIPER</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <h1>Dealer Settings</h1>
+            </div>
+
+            <div class="content-body">
+                <section class="settings-section">
+                    <h2>Dealership URL</h2>
+                    <p class="instruction-text">Add your dealership portal URL for customer access</p>
+
+                    <div class="url-input-group">
+                        <input
+                            type="text"
+                            id="dealershipUrl"
+                            class="url-input"
+                            placeholder="example.com"
+                            value=""
+                        >
+                        <button id="saveBtn" class="save-button">Save</button>
+                    </div>
+
+                    <div id="statusMessage" class="status-message"></div>
+
+                    <div id="urlDisplay" class="url-display"></div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
